@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Newsletter Popup</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+</head>
+<body>
+  <button class="button" id="openBtn">Subscribe Us</button>
+
+  <div class="overlay" id="overlay"></div>
+
+  <div class="newsletter" id="newsletter">
+    <button class="close" id="closeBtn">
+      <i class="fa fa-times fa-2x" aria-hidden="true"></i>
+    </button>
+
+    <h2>Join Our Exclusive Newsletter</h2>
+    <p>Follow my other courses from the instructor profile.</p>
+
+    <div class="box">
+      <input type="email" placeholder="Enter email" />
+    </div>
+    <div class="box">
+      <button type="submit">Sign Up</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
